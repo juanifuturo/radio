@@ -373,5 +373,13 @@
       "description": "Comenzamos el último mes del año con sesión en directo a los platos, de la mano de Franz4x4, directamente desde Santa Coloma de Gramenet. Con nuestro invitado conversamos, entre otras cosas, sobre su trayectoria musical, la importancia de los sonidos jamaicanos, el Bar Berenguer, y el coleccionismo de 7″.",
       "duration": "1:34:15"
     }
+  }, 
+  {
+    "slot": 26,
+    "link": "https://pod.link/969853597",
+    "name": "TIEMPO DE CULTO",
+    "rss": "https://feeds.ivoox.com/feed_fg_f1153358_filtro_1.xml",
+    
+    }
   }
 ]
